@@ -105,7 +105,7 @@ export default function ProjectsPage() {
     .slice(0, 6);
 
   return (
-    <section className="relative min-h-screen bg-[#080808] text-white overflow-x-clip pt-24 md:pt-28 pb-20 px-4 sm:px-8 md:px-14">
+    <section className="relative min-h-screen bg-transparent text-white overflow-x-clip pt-24 md:pt-28 pb-20 px-4 sm:px-8 md:px-14">
       <div className="relative z-10 max-w-7xl mx-auto">
         {/* ── HEADER: NEVER OVERLAPPED BY CARDS ── */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 md:mb-10">

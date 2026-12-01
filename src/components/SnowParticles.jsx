@@ -2,8 +2,8 @@
 import { useEffect, useRef } from "react";
 
 /**
- * Lightweight 60fps floating white snowflake / cosmic dust particles canvas.
- * Pauses automatically on hidden tabs and adds zero blur/compositing lag.
+ * Slow, GPU-friendly 3D perspective depth field of drifting white snowflakes.
+ * Sits strictly behind foreground text and project cards (z-[2]).
  */
 export default function SnowParticles() {
   const canvasRef = useRef(null);
@@ -17,16 +17,21 @@ export default function SnowParticles() {
     let rafId = 0;
     let width = 0;
     let height = 0;
+    let targetMx = 0;
+    let targetMy = 0;
+    let smoothMx = 0;
+    let smoothMy = 0;
 
-    const flakes = Array.from({ length: 82 }, (_, i) => ({
-      x: ((i * 67.31) % 100) / 100,
-      y: ((i * 43.17) % 100) / 100,
-      r: 0.8 + ((i * 19) % 10) * 0.16,
-      vy: 0.00018 + ((i * 7) % 11) * 0.000035,
-      swayAmp: 0.006 + ((i * 13) % 7) * 0.002,
-      swayFreq: 0.4 + ((i * 5) % 9) * 0.12,
-      alpha: 0.25 + ((i * 11) % 10) * 0.05,
-      phase: i * 0.85,
+    // 3D coordinates in [-1, 1] x [-1, 1] x [0.25, 1.35] (smaller z = closer to camera)
+    const flakes = Array.from({ length: 72 }, (_, i) => ({
+      x: (((i * 73.13) % 200) / 100) - 1,
+      y: (((i * 41.89) % 200) / 100) - 1,
+      z: 0.28 + ((i * 19.7) % 100) / 95,
+      vy: 0.000028 + ((i * 7) % 9) * 0.000007,
+      swayAmp: 0.012 + ((i * 11) % 7) * 0.004,
+      swayFreq: 0.16 + ((i * 5) % 7) * 0.04,
+      phase: i * 0.9,
+      baseAlpha: 0.24 + ((i * 13) % 8) * 0.055,
     }));
 
     function resize() {
@@ -38,6 +43,12 @@ export default function SnowParticles() {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     }
 
+    function onPointerMove(e) {
+      if (!width || !height) return;
+      targetMx = (e.clientX / width - 0.5) * 2;
+      targetMy = (e.clientY / height - 0.5) * 2;
+    }
+
     let lastTime = performance.now();
 
     function draw(now) {
@@ -45,20 +56,48 @@ export default function SnowParticles() {
       lastTime = now;
       const t = now * 0.001;
 
+      // Damped 3D camera sway
+      smoothMx += (targetMx - smoothMx) * 0.03;
+      smoothMy += (targetMy - smoothMy) * 0.03;
+
       ctx.clearRect(0, 0, width, height);
+
+      const cx = width * 0.5;
+      const cy = height * 0.5;
+      const spreadX = width * 0.62;
+      const spreadY = height * 0.62;
 
       for (const f of flakes) {
         f.y += f.vy * dt;
-        if (f.y > 1.03) {
-          f.y = -0.03;
-        }
-        const px = (f.x + Math.sin(t * f.swayFreq + f.phase) * f.swayAmp) * width;
-        const py = f.y * height;
+        if (f.y > 1.15) f.y = -1.15;
 
-        ctx.fillStyle = `rgba(255, 255, 255, ${f.alpha.toFixed(2)})`;
-        ctx.beginPath();
-        ctx.arc(px, py, f.r, 0, Math.PI * 2);
-        ctx.fill();
+        const depthScale = 1 / f.z;
+        const swayX = Math.sin(t * f.swayFreq + f.phase) * f.swayAmp;
+
+        // Perspective projection + 3D parallax offset inversely proportional to z
+        const sx = cx + ((f.x + swayX - smoothMx * 0.065) * spreadX) * (depthScale * 0.72);
+        const sy = cy + ((f.y - smoothMy * 0.045) * spreadY) * (depthScale * 0.72);
+
+        if (sx < -20 || sx > width + 20 || sy < -20 || sy > height + 20) continue;
+
+        const radius = Math.max(0.65, Math.min(2.6, 1.35 * depthScale));
+        const alpha = Math.min(0.75, f.baseAlpha * Math.min(1.2, depthScale * 0.85));
+
+        if (depthScale > 1.35) {
+          // Soft 3D bokeh halo for closer foreground-depth background particles
+          const grad = ctx.createRadialGradient(sx, sy, 0, sx, sy, radius * 2.2);
+          grad.addColorStop(0, `rgba(255, 255, 255, ${alpha.toFixed(2)})`);
+          grad.addColorStop(1, "rgba(255, 255, 255, 0)");
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.arc(sx, sy, radius * 2.2, 0, Math.PI * 2);
+          ctx.fill();
+        } else {
+          ctx.fillStyle = `rgba(255, 255, 255, ${alpha.toFixed(2)})`;
+          ctx.beginPath();
+          ctx.arc(sx, sy, radius, 0, Math.PI * 2);
+          ctx.fill();
+        }
       }
 
       rafId = requestAnimationFrame(draw);
@@ -67,9 +106,11 @@ export default function SnowParticles() {
     resize();
     rafId = requestAnimationFrame(draw);
     window.addEventListener("resize", resize, { passive: true });
+    window.addEventListener("pointermove", onPointerMove, { passive: true });
     return () => {
       cancelAnimationFrame(rafId);
       window.removeEventListener("resize", resize);
+      window.removeEventListener("pointermove", onPointerMove);
     };
   }, []);
 
@@ -77,7 +118,7 @@ export default function SnowParticles() {
     <canvas
       ref={canvasRef}
       aria-hidden="true"
-      className="fixed inset-0 w-full h-full pointer-events-none z-[35]"
+      className="fixed inset-0 w-full h-full pointer-events-none z-[2]"
     />
   );
 }

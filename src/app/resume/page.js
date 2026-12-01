@@ -42,7 +42,7 @@ export default function ResumePage() {
         }
       `}</style>
 
-      <div className="resume-wrap min-h-screen bg-[#080808] px-4 md:px-10 pt-28 pb-20">
+      <div className="resume-wrap min-h-screen bg-transparent px-4 md:px-10 pt-28 pb-20">
         {/* Top Action Bar */}
         <div className="max-w-[820px] mx-auto mb-6 flex flex-wrap items-center justify-between gap-4 print:hidden">
           <div>

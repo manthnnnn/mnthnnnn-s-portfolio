@@ -78,7 +78,7 @@ export default function ProjectPage() {
 
   return (
     <PageShell>
-      <div className="min-h-screen bg-[#080808] text-white">
+      <div className="min-h-screen bg-transparent text-white">
         {loading && (
           <div className="flex items-center justify-center min-h-screen">
             <div className="w-6 h-6 border-2 border-white/20 border-t-[#ff6b1a] rounded-full animate-spin" />
