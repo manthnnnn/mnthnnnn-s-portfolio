@@ -1,0 +1,36 @@
+# Manthan Arjun Kadam — AI & ML Engineer, GenAI Systems & Full-Stack AI Builder
+
+> Manthan Arjun Kadam is an AI & ML Engineer from Pune, India (B.Sc. Artificial Intelligence & Machine Learning, CGPA 8.87/10).
+> He builds production AI systems end to end: RAG applications with vLLM inference, Qdrant hybrid retrieval, and Redis semantic caching; autonomous AI agents; predictive machine learning pipelines; and full-stack AI applications.
+> Founder of SubmitKit (submitkit.in) and former Full-Stack AI Engineer Intern at Serein Cloud LLP. Available immediately.
+
+## Experience
+- **Founder & Product Developer — SubmitKit** (Jun 2026 – Present, Pune): Next.js + Supabase storefront selling 11 ready-made project kits (₹299/499) and 48–72 hour custom builds with Razorpay payments, AWS S3 file delivery, and an LLM-powered project planner (Gemini/OpenAI).
+- **Full-Stack AI Engineer Intern — Serein Cloud LLP** (Jun – Sep 2026, Pune, WFH): Built document intelligence pipelines: async PDF, TXT, and Markdown parsing & chunking, dense-vector embeddings, RAG retrieval, and FastAPI/Node.js endpoints.
+- **Technical Project Lead & Peer Mentor — Dr. D. Y. Patil College, Pimpri** (Jan 2025 – Present): Leads AI/ML technical projects and mentors peers.
+
+## Featured Projects
+- **SubmitKit** (Jun 2026 – Present): Live Next.js + Supabase storefront selling 11 ready-made project kits and 48–72h custom builds with Razorpay, AWS S3, and an LLM-powered project planner. URL: https://submitkit.in
+- **VLLM-RAG** (Nov 2026): Enterprise Document Intelligence with Qwen 2.5 7B on vLLM, Qdrant hybrid retrieval (RRF + role-based filters), Redis semantic caching, async FastAPI, Docker. GitHub: https://github.com/manthnnnn/VLLM-RAG
+- **Drone Security Monitoring Agent** (Nov 2026): Autonomous event analysis over property video feeds & telemetry with SQLite frame index, rule-based alerts, 27 frames, 22 events, 3 alerts, 42 tests passing. Demo: https://flytbase-two.vercel.app | GitHub: https://github.com/manthnnnn/Drone-security-system
+- **AeroFuel AI** (Aug 2026): Aircraft fuel prediction on a 10,000-record flight dataset across 5 models (CatBoost, XGBoost, LightGBM, Random Forest, GradientBoosting), R² 0.96 with SHAP explanations. Demo: https://aerofuelai1.vercel.app | GitHub: https://github.com/manthnnnn/Aerofuel-AI-
+
+## Technical Skills
+- **Languages:** Python, JavaScript / TypeScript, SQL (also C, C++, Java, MySQL)
+- **GenAI / LLM Engineering:** LLMs, RAG, Prompt Engineering, Agentic AI, vLLM, Qdrant, Redis, OpenAI API, Hybrid Search, Semantic Caching, FAISS, ChromaDB
+- **Machine Learning:** scikit-learn, CatBoost, XGBoost, LightGBM, pandas, NumPy, SHAP
+- **Backend / Full-Stack:** FastAPI, React, Next.js, Node.js, Supabase, Tailwind CSS, Pydantic, REST APIs
+- **Tools / Infrastructure:** Docker, Git, GitHub, SQLite, AWS S3, Streamlit
+
+## Education & Certifications
+- B.Sc. Artificial Intelligence and Machine Learning (2024–2027), Dr. D. Y. Patil Arts, Commerce and Science College, Pimpri, Pune (SPPU) — CGPA 8.87/10.
+- Smart India Hackathon 2026 Round 2 Team Lead; Space Shield-AI poster (Avinya).
+- Certifications: Udemy ML A-Z (2026), Flask 30-hour (2026), Google Cloud Intro to GenAI (2025), HP LIFE AI for Beginners (2025), C Programming 100/100 (2022).
+
+## Contact & Availability
+- Open to: AI Engineer, Machine Learning Engineer, Gen AI Engineer roles (Pune / Mumbai on-site or hybrid, and remote). Available immediately.
+- Email: manthankadam006@gmail.com
+- Phone / WhatsApp: +91 87998 14256
+- LinkedIn: https://www.linkedin.com/in/manthan-kadam06
+- GitHub: https://github.com/manthnnnn
+- Product: https://submitkit.in

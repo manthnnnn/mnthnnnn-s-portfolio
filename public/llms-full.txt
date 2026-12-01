@@ -1,0 +1,55 @@
+# Manthan Arjun Kadam — Complete Portfolio & Engineering Dossier
+
+## Overview
+- **Name:** Manthan Arjun Kadam
+- **Location:** Pune, Maharashtra, India
+- **Email:** manthankadam006@gmail.com
+- **Phone / WhatsApp:** +91 87998 14256
+- **LinkedIn:** https://www.linkedin.com/in/manthan-kadam06
+- **GitHub:** https://github.com/manthnnnn
+- **Live Product:** https://submitkit.in
+- **Availability:** Available immediately for AI Engineer, Machine Learning Engineer, and Gen AI Engineer roles (Pune / Mumbai on-site or hybrid, and remote), as well as AI Consulting, LLM App Development, RAG Chatbot Development, AI Agent Development, Data Analysis, AI Research, Machine Learning, Computer Vision, and Data Science.
+
+## About
+I'm Manthan Arjun Kadam, an AI & ML engineer from Pune, India (B.Sc. Artificial Intelligence & Machine Learning, CGPA 8.87/10). I build production AI systems end to end: RAG applications with vLLM inference, hybrid retrieval and semantic caching; agentic AI solutions; predictive machine learning pipelines; and full-stack AI applications. I'm the founder of SubmitKit, a live full-stack AI product, and a former Full-Stack AI Engineer Intern at Serein Cloud LLP.
+
+## Detailed Experience
+1. **SubmitKit — Founder & Product Developer** (Jun 2026 – Present, Pune)
+   - Built and shipped SubmitKit end to end at submitkit.in.
+   - Next.js + Supabase storefront selling 11 ready-made project kits (₹299/₹499) and custom builds in 48–72 hours.
+   - Integrated Razorpay payments, AWS S3 file delivery, and an LLM-powered project planner (Gemini/OpenAI).
+
+2. **Serein Cloud LLP — Full-Stack AI Engineer Intern** (Jun 2026 – Sep 2026, Pune · Work from Home)
+   - Built document intelligence pipelines: asynchronous parsing and chunking of PDF, TXT, and Markdown documents; dense-vector embeddings and RAG retrieval; FastAPI and Node.js endpoints.
+
+3. **Dr. D. Y. Patil College, Pimpri — Technical Project Lead & Peer Mentor** (Jan 2025 – Present, Pune)
+   - Leads college AI/ML technical projects and mentors peers on end-to-end project engineering.
+
+## Featured Projects
+1. **VLLM-RAG — Enterprise Document Intelligence** (Nov 2026)
+   - Stack: Python, vLLM, Qwen 2.5 7B, RAG, FastAPI, Qdrant, Redis, Docker
+   - Pipeline: ingestion, custom document chunking, dense + sparse embeddings, Qdrant hybrid retrieval with RRF and role-based filters, Redis semantic caching, and vLLM inference producing source-grounded answers with exact citations; async FastAPI services, on-prem Docker deployment.
+   - GitHub: https://github.com/manthnnnn/VLLM-RAG
+
+2. **Drone Security Monitoring Agent — Autonomous Event Analysis** (Nov 2026)
+   - Stack: Python (standard library), SQLite, multi-step agent loop, live dashboard
+   - Watches property video feeds & telemetry, logs every object and event, raises rule-based security alerts with cooldowns, and answers plain-English questions from a searchable frame index; 27 frames, 22 events, 3 alerts in a simulated day, 42 automated tests passing.
+   - Demo: https://flytbase-two.vercel.app
+   - GitHub: https://github.com/manthnnnn/Drone-security-system
+
+3. **AeroFuel AI — Aircraft Fuel Prediction** (Aug 2026)
+   - Stack: Python, CatBoost, XGBoost, LightGBM, Random Forest, scikit-learn, pandas, SHAP
+   - Predicts aircraft fuel consumption from a 10,000-record flight dataset; 5 models trained & evaluated with 80/20 split; best R² 0.96 (GradientBoosting), with SHAP explanations.
+   - Demo: https://aerofuelai1.vercel.app
+   - GitHub: https://github.com/manthnnnn/Aerofuel-AI-
+
+4. **SubmitKit — Live Full-Stack AI Storefront** (Jun 2026 – Present)
+   - Stack: Next.js, Supabase, Razorpay, AWS S3, Gemini, OpenAI, Tailwind CSS
+   - Storefront selling 11 ready-made project kits (₹299/₹499) and custom builds in 48–72 hours with Razorpay, AWS S3, and an LLM-powered project planner.
+   - Live: https://submitkit.in | GitHub: https://github.com/manthnnnn
+
+## Education, Certifications & Achievements
+- **B.Sc. Artificial Intelligence and Machine Learning (2024 – 2027)** — Dr. D. Y. Patil Arts, Commerce and Science College, Pimpri, Pune (Savitribai Phule Pune University). CGPA: 8.87/10. Core subjects: Data Structures, Statistics, Deep Learning, NLP, Generative AI, Big Data.
+- **Achievements:** Led team to Round 2, Smart India Hackathon 2026 (internal); "Space Shield-AI" poster, Avinya Research Project Competition.
+- **Certifications:** C Programming 100/100 (2022), Flask 30-hour course (Jan 2026), Machine Learning A-Z Udemy (Aug 2026), Introduction to Generative AI Google Cloud Skills Boost (Oct 2025), AI for Beginners HP LIFE (Sep 2025).
+- **Languages:** English, Hindi, Marathi.
