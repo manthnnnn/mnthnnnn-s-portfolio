@@ -9,6 +9,7 @@ gsap.registerPlugin(ScrollTrigger);
 import dynamic from "next/dynamic";
 import Cursor from "../components/Cursor";
 import Navbar from "../components/Navbar";
+import SnowParticles from "../components/SnowParticles";
 const VideoScrub = dynamic(() => import("../components/VideoScrub"), { ssr: false });
 import Hero from "../components/Hero";
 import About from "../components/About";
@@ -66,7 +67,8 @@ export default function Home() {
       {/* sticky scrubbed video — lives behind everything */}
       <VideoScrub />
 
-      {/* scroll progress indicator */}
+      {/* soft drifting white snowflakes */}
+      <SnowParticles />
 
       {/* fixed nav */}
       <Navbar />

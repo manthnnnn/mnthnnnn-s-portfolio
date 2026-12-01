@@ -11,72 +11,6 @@ function safeUrl(url) {
   return /^https?:\/\//i.test(url) ? url : `https://${url}`;
 }
 
-/**
- * Lightweight cosmic starfield background matching the dark obsidian #080808 aesthetic.
- */
-function StarfieldCanvas() {
-  const canvasRef = useRef(null);
-
-  useEffect(() => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const ctx = canvas.getContext("2d");
-    if (!ctx) return;
-
-    let rafId = 0;
-    let width = 0;
-    let height = 0;
-    const stars = Array.from({ length: 110 }, (_, i) => ({
-      x: ((i * 73.13) % 100) / 100,
-      y: ((i * 41.89) % 100) / 100,
-      r: (i % 5 === 0 ? 1.55 : i % 2 === 0 ? 1.05 : 0.7),
-      phase: i * 0.7,
-      speed: 0.004 + (i % 7) * 0.0012,
-      orange: i % 11 === 0,
-    }));
-
-    function resize() {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      width = window.innerWidth;
-      height = window.innerHeight;
-      canvas.width = width * dpr;
-      canvas.height = height * dpr;
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    }
-
-    function draw(time) {
-      ctx.clearRect(0, 0, width, height);
-      const t = time * 0.001;
-      for (const s of stars) {
-        const twinkle = 0.35 + 0.55 * Math.sin(t * s.speed * 180 + s.phase);
-        ctx.fillStyle = s.orange
-          ? `rgba(255, 107, 26, ${(twinkle * 0.75).toFixed(2)})`
-          : `rgba(255, 255, 255, ${(twinkle * 0.65).toFixed(2)})`;
-        ctx.beginPath();
-        ctx.arc(s.x * width, s.y * height, s.r, 0, Math.PI * 2);
-        ctx.fill();
-      }
-      rafId = requestAnimationFrame(draw);
-    }
-
-    resize();
-    rafId = requestAnimationFrame(draw);
-    window.addEventListener("resize", resize);
-    return () => {
-      cancelAnimationFrame(rafId);
-      window.removeEventListener("resize", resize);
-    };
-  }, []);
-
-  return (
-    <canvas
-      ref={canvasRef}
-      aria-hidden="true"
-      className="fixed inset-0 w-full h-full pointer-events-none z-0"
-    />
-  );
-}
-
 function resolveCategory(catParam) {
   if (!catParam) return "ALL";
   const c = catParam.toLowerCase();
@@ -172,8 +106,6 @@ export default function ProjectsPage() {
 
   return (
     <section className="relative min-h-screen bg-[#080808] text-white overflow-x-clip pt-24 md:pt-28 pb-20 px-4 sm:px-8 md:px-14">
-      <StarfieldCanvas />
-
       <div className="relative z-10 max-w-7xl mx-auto">
         {/* ── HEADER: NEVER OVERLAPPED BY CARDS ── */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 md:mb-10">

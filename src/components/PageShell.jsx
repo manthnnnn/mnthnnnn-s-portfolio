@@ -5,16 +5,17 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Cursor from "./Cursor";
 import Navbar from "./Navbar";
+import SnowParticles from "./SnowParticles";
 
 gsap.registerPlugin(ScrollTrigger);
 
 export default function PageShell({ children }) {
   useEffect(() => {
     const lenis = new Lenis({
-      lerp: 0.08,
+      lerp: 0.095,
       smoothWheel: true,
       syncTouch: true,
-      wheelMultiplier: 0.95,
+      wheelMultiplier: 0.9,
     });
     lenis.on("scroll", ScrollTrigger.update);
     const tick = (time) => lenis.raf(time * 1000);
@@ -29,6 +30,7 @@ export default function PageShell({ children }) {
   return (
     <main>
       <div className="grain-overlay" />
+      <SnowParticles />
       <Cursor />
       <Navbar />
       <div className="relative z-10">{children}</div>
