@@ -127,7 +127,7 @@ function ProjectShowcaseRow({ project, isOpen, onOpen, onDismiss }) {
       <div className="hidden lg:block" aria-hidden="true" />
 
       {/* Right Floating 3D Laptop Preview — ONLY visible after clicking the project name, disappears on cursor leave */}
-      <div className="min-h-[190px] w-full max-w-[290px] lg:justify-self-end flex items-center justify-end">
+      <div className="min-h-[175px] w-full max-w-[185px] sm:max-w-[205px] lg:justify-self-end flex items-center justify-end">
         <AnimatePresence mode="wait">
           {isOpen && (
             <motion.div

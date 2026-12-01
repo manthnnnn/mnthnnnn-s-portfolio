@@ -109,7 +109,7 @@ export default function ProjectPage() {
                     <img
                       src={project.image_url || project.mobile_image_url}
                       alt={project.title}
-                      className="absolute inset-0 w-full h-full object-cover"
+                      className="absolute inset-0 w-full h-full object-cover object-[50%_56%]"
                     />
                   </picture>
                 )
