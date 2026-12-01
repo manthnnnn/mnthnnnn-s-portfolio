@@ -53,9 +53,12 @@ export default function MarqueeStrip() {
         </p>
       </div>
 
-      {/* Continuous Rotating Typographic Marquee */}
-      <div className="relative w-full overflow-hidden border-y border-white/[0.06] py-5 md:py-6">
-        <div className="marquee-track flex w-max will-change-transform">
+      {/* Continuous Rotating Typographic Marquee — clean, zero border lines */}
+      <div className="relative w-full overflow-hidden py-5 md:py-6">
+        <div
+          className="marquee-track flex w-max will-change-transform"
+          style={{ transformStyle: "preserve-3d" }}
+        >
           <TrackGroup />
           <TrackGroup />
         </div>
