@@ -27,7 +27,7 @@ export const HEADING = {
 
 // *word* = highlighted/bold in BlurText
 export const BIO = [
-  "I'm *Manthan Arjun Kadam*, an *AI & ML Engineer* from *Pune, India* pursuing my B.Sc. in Artificial Intelligence and Machine Learning at Dr. D. Y. Patil Arts, Commerce and Science College, Pimpri (*CGPA 8.87/10*). I build production AI systems end to end—across *LLM-powered* document intelligence, *agentic* monitoring, and *predictive* machine learning.",
+  "I'm *Manthan Arjun Kadam*, an *AI & ML Engineer* from *Pune, India* specializing in Artificial Intelligence and Machine Learning (*8.87/10 CGPA*). I build production AI systems end to end—across *LLM-powered* document intelligence, *agentic* monitoring, and *predictive* machine learning.",
   "I am the Founder & Product Developer of *SubmitKit* (submitkit.in), a live *Next.js + Supabase* storefront selling 11 ready-made project kits and 48–72 hour custom builds with *Razorpay* payments, *AWS S3* delivery, and an *LLM-powered* project planner (Gemini/OpenAI).",
   "Previously, I worked as a *Full-Stack AI Engineer Intern* at *Serein Cloud LLP*, building asynchronous parsing and chunking of PDF, TXT, and Markdown documents, dense-vector embeddings, *RAG* retrieval, and production *FastAPI* & *Node.js* endpoints.",
   "My core projects span *SubmitKit* (submitkit.in), *VLLM-RAG* (Qwen 2.5 7B, *Qdrant* hybrid RRF retrieval, *Redis* semantic caching, on-prem Docker), *Drone Security Monitoring Agent* (autonomous SQLite frame index, rule-based alerts, 42 tests passing), and *AeroFuel AI* (10,000-record flight ML pipeline achieving *0.96 R²* with *SHAP* explanations).",

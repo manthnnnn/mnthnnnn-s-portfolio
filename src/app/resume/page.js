@@ -12,10 +12,20 @@ export default function ResumePage() {
   return (
     <PageShell>
       <style>{`
-        @page { size: A4; margin: 0.42in 0.5in; }
+        @page { size: A4; margin: 0.32in 0.44in; }
         @media print {
-          body { background: #ffffff !important; color: #111111 !important; }
-          .grain-overlay, .bottom-blur, nav { display: none !important; }
+          html, body, main {
+            background: #ffffff !important;
+            color: #111111 !important;
+            height: auto !important;
+            min-height: 0 !important;
+          }
+          .grain-overlay, .bottom-blur, nav, footer { display: none !important; }
+          .resume-wrap {
+            padding: 0 !important;
+            min-height: 0 !important;
+            background: #ffffff !important;
+          }
           .resume-sheet {
             box-shadow: none !important;
             border: none !important;
@@ -23,8 +33,12 @@ export default function ResumePage() {
             margin: 0 !important;
             max-width: 100% !important;
             border-radius: 0 !important;
+            font-size: 11px !important;
+            line-height: 1.32 !important;
           }
-          .resume-wrap { padding: 0 !important; background: #ffffff !important; }
+          .resume-sheet h1 { font-size: 20px !important; }
+          .resume-sheet section { margin-top: 8px !important; }
+          .resume-sheet section h2 { font-size: 10px !important; margin-bottom: 4px !important; }
         }
       `}</style>
 
@@ -80,7 +94,7 @@ export default function ResumePage() {
               Summary
             </h2>
             <p className="text-[#1a1a1a]">
-              B.Sc. Artificial Intelligence and Machine Learning student building end-to-end AI systems across LLM-powered
+              AI &amp; Machine Learning Engineer building end-to-end AI systems across LLM-powered
               document intelligence, agentic monitoring and predictive machine learning. Founder of a live AI product
               with prior Full-Stack AI Engineering internship experience. Available immediately for AI, ML, and GenAI Engineer roles.
             </p>

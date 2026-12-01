@@ -97,7 +97,7 @@ export default function Hero() {
             className="text-xs md:text-sm text-white/45 font-light leading-relaxed"
           />
           <BlurText
-            text="Founder of *SubmitKit* (submitkit.in) and former Full-Stack AI Engineer Intern at *Serein* *Cloud* *LLP*. Based in *Pune*, pursuing B.Sc. AI & ML (*8.87* CGPA) and *available* *immediately*."
+            text="Founder of *SubmitKit* (submitkit.in) and former Full-Stack AI Engineer Intern at *Serein* *Cloud* *LLP*. Based in *Pune*, *AI & ML Engineer* (*8.87/10* CGPA), and *available* *immediately*."
             delay={14}
             animateBy="words"
             direction="bottom"

@@ -15,7 +15,7 @@ export async function GET() {
     open_to: ["AI Engineer", "Machine Learning Engineer", "Gen AI Engineer"],
     work_modes: ["Pune / Mumbai (On-site or Hybrid)", "Remote"],
     summary:
-      "B.Sc. Artificial Intelligence and Machine Learning student (CGPA 8.87/10) building end-to-end AI systems across LLM-powered document intelligence, agentic monitoring, and predictive machine learning. Founder of SubmitKit and former Full-Stack AI Engineer Intern at Serein Cloud LLP.",
+      "AI & ML Engineer (CGPA 8.87/10, B.Sc. Artificial Intelligence and Machine Learning) building end-to-end AI systems across LLM-powered document intelligence, agentic monitoring, and predictive machine learning. Founder of SubmitKit and former Full-Stack AI Engineer Intern at Serein Cloud LLP.",
 
     services: [
       "AI Consulting",

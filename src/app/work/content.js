@@ -443,7 +443,7 @@ export const FALLBACK_PROJECTS = [
     ],
     architectureSummary: {
       problem:
-        "Students and builders waste days setting up repetitive boilerplate, cloud delivery, and architecture planning before shipping demos or academic submissions.",
+        "Builders and engineering teams waste days setting up repetitive boilerplate, cloud delivery, and architecture planning before shipping demos or production launches.",
       approach:
         "Engineered a complete full-stack commerce platform using Next.js and Supabase, integrating Razorpay payment verification, signed AWS S3 bundle delivery, and an LLM project planner powered by Gemini/OpenAI.",
       impact:

@@ -108,7 +108,7 @@ const jsonLd = {
       telephone: "+91-8799814256",
       jobTitle: "AI & ML Engineer",
       description:
-        "B.Sc. Artificial Intelligence & Machine Learning student (CGPA 8.87/10) in Pune, India building end-to-end AI systems across vLLM RAG, autonomous AI agents, predictive machine learning, and full-stack AI applications.",
+        "AI & ML Engineer (CGPA 8.87/10, B.Sc. Artificial Intelligence & Machine Learning) in Pune, India building end-to-end AI systems across vLLM RAG, autonomous AI agents, predictive machine learning, and full-stack AI applications.",
       knowsAbout: [
         "Python", "JavaScript", "TypeScript", "SQL", "LLMs", "RAG", "Prompt Engineering",
         "Agentic AI", "vLLM", "Qdrant", "Redis", "OpenAI API", "Hybrid Search",

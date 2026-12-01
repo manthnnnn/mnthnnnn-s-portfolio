@@ -24,10 +24,10 @@ export default function Home() {
 
   useEffect(() => {
     const lenis = new Lenis({
-      lerp: 0.072,
+      lerp: 0.095,
       smoothWheel: true,
       syncTouch: true,
-      wheelMultiplier: 0.95,
+      wheelMultiplier: 0.9,
     });
 
     lenis.on("scroll", () => {
